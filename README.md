@@ -86,31 +86,31 @@ The overall workflow is:
 
 DNA Methylation Data
 
-&#x20;       ↓
+        ↓
 
 Data Download
 
-&#x20;       ↓
+        ↓
 
 Data Exploration \& Preprocessing
 
-&#x20;       ↓
+        ↓
 
 CpG Feature Selection
 
-&#x20;       ↓
+        ↓
 
 Gradient Boosting Regression
 
-&#x20;       ↓
+        ↓
 
 Age Prediction
 
-&#x20;       ↓
+        ↓
 
 Ridge Tissue Correction
 
-&#x20;       ↓
+        ↓
 
 Cross-Tissue Biological Age Prediction
 
