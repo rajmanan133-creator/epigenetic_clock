@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/*
+!data/README.md
+
+# Model files / large generated files
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Environment / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
