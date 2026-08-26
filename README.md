@@ -156,8 +156,3 @@ predicted_age = model.predict(X_scaled)[0]
 - Shokhirev, M. N. et al. (2024). *CheekAge, a next-generation epigenetic buccal clock, is predictive of mortality in human blood.* Frontiers in Aging, 5.
 - Trejo-Lopez, J. A. et al. (2023). *Precious1GPT: multimodal transformer-based epigenetic clock for age prediction.* Journal of Computational Biology, 30(8), 892–904.
 
----
-
-## 📝 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
